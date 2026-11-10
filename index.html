@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>School Management System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-in">
+        <div class="brand">
+          <div class="brand-mark" id="brandMark">S</div>
+          <div style="min-width:0">
+            <div class="brand-name" id="brandName">School</div>
+            <div class="brand-sub" id="brandSub">Management System</div>
+          </div>
+        </div>
+        <button class="mode-chip" id="modeChip" title="Switch Principal / Teacher mode">Principal</button>
+        <button class="icon-btn" id="themeBtn" title="Theme: dark / light / system" aria-label="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <div class="layout">
+        <nav class="sidebar" id="sidebar" aria-label="Sections"></nav>
+        <main>
+          <div id="view">
+            <div class="spinner"></div>
+            <p class="loading-note">Loading live data from the school database…</p>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+
+    <div class="sheet-back" id="sheetBack"></div>
+    <section class="sheet" id="sheet" role="dialog" aria-modal="true">
+      <div class="sheet-grab"></div>
+      <div id="sheetBody"></div>
+    </section>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
